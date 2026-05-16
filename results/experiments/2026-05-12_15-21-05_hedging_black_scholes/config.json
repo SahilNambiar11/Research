@@ -1,0 +1,27 @@
+{
+  "experiment_name": "2026-05-12_15-21-05_hedging_black_scholes",
+  "runtime_mode": "hedging_backtest",
+  "regime": "black_scholes",
+  "source_multiseed_experiment": "results/experiments/2026-05-10_22-40-16_multiseed",
+  "seeds_used": [
+    42,
+    123,
+    456,
+    789,
+    999
+  ],
+  "model_types": [
+    "VanillaFNN",
+    "ResidualApproximator",
+    "XGBoost",
+    "BlackScholes"
+  ],
+  "sample_sizes": {
+    "paths": 1000,
+    "days": 60
+  },
+  "ood_regimes_used": [
+    "black_scholes"
+  ],
+  "risk_free_rate": 0.02
+}

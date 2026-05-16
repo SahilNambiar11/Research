@@ -1,0 +1,36 @@
+{
+  "experiment_name": "2026-05-10_22-45-42_merton",
+  "runtime_mode": "eval",
+  "seeds_used": [
+    123,
+    42,
+    456,
+    789,
+    999
+  ],
+  "model_types": [
+    "VanillaFNN",
+    "ResidualApproximator",
+    "XGBoost"
+  ],
+  "sample_sizes": {
+    "id": 10000,
+    "ood": 10000,
+    "mc_paths": 4096,
+    "steps": 64,
+    "batch_size": 8192
+  },
+  "ood_regimes_used": [
+    {
+      "name": "Merton",
+      "lambda_range": [
+        0.25,
+        1.5
+      ],
+      "mu_j": -0.1,
+      "sigma_j": 0.25
+    }
+  ],
+  "risk_free_rate": 0.02,
+  "device": "cpu"
+}

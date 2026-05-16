@@ -1,0 +1,30 @@
+{
+  "experiment_name": "2026-05-10_22-44-39_heston",
+  "runtime_mode": "eval",
+  "seeds_used": [
+    7777
+  ],
+  "model_types": [
+    "VanillaFNN",
+    "ResidualApproximator",
+    "XGBoost"
+  ],
+  "sample_sizes": {
+    "id": 10000,
+    "ood": 10000,
+    "mc_paths": 4096,
+    "steps": 64,
+    "batch_size": 8192
+  },
+  "ood_regimes_used": [
+    {
+      "name": "Heston",
+      "kappa": 2.0,
+      "theta": 0.04,
+      "xi": 0.6,
+      "rho": -0.65
+    }
+  ],
+  "risk_free_rate": 0.02,
+  "device": "cpu"
+}

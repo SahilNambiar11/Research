@@ -1,0 +1,27 @@
+{
+  "experiment_name": "2026-05-10_22-40-16_multiseed",
+  "runtime_mode": "multiseed",
+  "seeds_used": [
+    42,
+    123,
+    456,
+    789,
+    999
+  ],
+  "model_types": [
+    "VanillaFNN",
+    "ResidualApproximator",
+    "XGBoost"
+  ],
+  "sample_sizes": {
+    "train": 100000,
+    "test": 30000,
+    "batch_size": 4096,
+    "epochs": 20
+  },
+  "ood_regimes_used": [
+    "Heston"
+  ],
+  "risk_free_rate": 0.02,
+  "device": "cpu"
+}
